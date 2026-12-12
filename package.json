@@ -6,7 +6,7 @@
   "scripts": {
     "audit:high": "pnpm audit --prod --audit-level high",
     "dev": "next dev --turbopack",
-    "build": "next build",
+    "build": "next build && node scripts/ffc-wrap-policy-pages.mjs out",
     "preview": "pnpm exec serve -s out -l 3000",
     "lint": "eslint",
     "format": "prettier --write .",
@@ -23,7 +23,7 @@
   "dependencies": {
     "framer-motion": "^12.42.2",
     "lucide-react": "^0.577.0",
-    "next": "~16.2.11",
+    "next": "~16.4.6",
     "postcss": "^8.5.18",
     "react": "19.2.7",
     "react-dom": "19.2.7",
