@@ -92,6 +92,8 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: ./out
+          # Ship public/.well-known/security.txt (dot folders are skipped by default).
+          include-hidden-files: true
 
   deploy:
     name: Deploy to GitHub Pages
