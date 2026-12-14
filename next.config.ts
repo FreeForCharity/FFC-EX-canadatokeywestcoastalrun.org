@@ -2,6 +2,9 @@ import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
   output: 'export',
+  // Policy pages must export as <route>/index.html: the copied site and the
+  // footer link to /privacy-policy/ with a trailing slash.
+  trailingSlash: true,
   env: {
     // The footer's "Manage this site" link names this site's own repository.
     // GitHub Actions sets GITHUB_REPOSITORY on every build.
