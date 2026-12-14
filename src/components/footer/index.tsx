@@ -7,6 +7,7 @@ import { Mail, Phone, MapPin, ArrowRight } from 'lucide-react'
 import { FaFacebookF, FaLinkedinIn, FaGithub } from 'react-icons/fa'
 import { FaXTwitter } from 'react-icons/fa6'
 import { MANAGE_THIS_SITE_TEXT, manageThisSiteHref } from '@/lib/manage-this-site'
+import { assetPath } from '@/lib/assetPath'
 
 const Footer: React.FC = () => {
   const currentYear = React.useMemo(() => new Date().getFullYear(), [])
@@ -36,7 +37,10 @@ const Footer: React.FC = () => {
               href="https://www.guidestar.org/profile/46-2471893"
               aria-label="View Free For Charity GuideStar Profile"
             >
-              <img src="/Svgs/footerImage.svg" alt="GuideStar Platinum Seal of Transparency" />
+              <img
+                src={assetPath('/Svgs/footerImage.svg')}
+                alt="GuideStar Platinum Seal of Transparency"
+              />
             </a>
             <Link
               href="https://www.guidestar.org/profile/shared/bbbe173a-87b9-4af9-a8a2-cae255a95742"
@@ -98,7 +102,7 @@ const Footer: React.FC = () => {
               {[
                 {
                   name: 'Free For Charity Donation Policy',
-                  href: '/free-for-charity-donation-policy',
+                  href: '/donation-policy',
                 },
                 {
                   name: 'Donation Policy',
