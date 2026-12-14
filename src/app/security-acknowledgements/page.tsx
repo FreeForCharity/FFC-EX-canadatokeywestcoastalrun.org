@@ -19,7 +19,7 @@ export default function SecurityAcknowledgements() {
         once a report is confirmed.
       </p>
       <p>
-        To report a problem, see the
+        To report a problem, see the{' '}
         <a href="../vulnerability-disclosure-policy/">Vulnerability Disclosure Policy</a>.
       </p>
     </main>

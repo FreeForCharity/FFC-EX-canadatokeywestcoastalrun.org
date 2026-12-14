@@ -32,7 +32,7 @@ export default function PrivacyPolicy() {
       </p>
       <h2>Cookies</h2>
       <p>
-        The site sets one cookie to remember your cookie choice. See the
+        The site sets one cookie to remember your cookie choice. See the{' '}
         <a href="../cookie-policy/">Cookie Policy</a> for details, including the outside services
         some pages show.
       </p>
@@ -54,7 +54,7 @@ export default function PrivacyPolicy() {
       </p>
       <h2>Contact</h2>
       <p>
-        Questions about this policy:
+        Questions about this policy:{' '}
         <a href="mailto:contact@canadatokeywestcoastalrun.org">
           contact@canadatokeywestcoastalrun.org
         </a>
