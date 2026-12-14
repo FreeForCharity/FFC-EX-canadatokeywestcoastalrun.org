@@ -1,50 +1,27 @@
-import React from 'react'
-import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Security Acknowledgements | Free For Charity',
-  description: 'Security Acknowledgements for Free For Charity website',
+  title: 'Security Acknowledgements | Canada to Key West Coastal Run',
+  description:
+    'People who have reported security problems with the Canada to Key West Coastal Run website.',
 }
 
-const index = () => {
+// Site-specific text (2026-12-14). Rendered inside <main> so
+// scripts/ffc-wrap-policy-pages.mjs puts it in the site's own header,
+// footer, colours and fonts after `next build`.
+export default function SecurityAcknowledgements() {
   return (
-    <div className="pt-[130px] pb-[54px]">
-      <div className="py-[27px] w-[90%] md:w-[80%] mx-auto">
-        <div className="border-t-[5px] border-[#0073e6] pt-[25px]" id="lato-font">
-          <h2 className="text-[30px] leading-[30px] font-[700] text-[#333] mt-[20px] mb-[25px]">
-            Security Acknowledgements
-          </h2>
-          <p className="mb-[20px] pb-[10px] text-[14px] font-[500] leading-[25px] text-[#666]">
-            Free For Charity would like to extend our sincere gratitude to the following security
-            researchers for their invaluable contributions in helping us keep our platform safe. By
-            responsibly disclosing vulnerabilities, they have played a crucial role in protecting
-            our users and our data.
-          </p>
-          <div
-            className="bg-[#f9f9f9] border-l-[5px] border-[#cccccc] p-[20px] mt-[30px] mb-[30px]"
-            id="lato-font"
-          >
-            <p className="mb-[10px]  text-[14px] font-[500] leading-[25px] text-[#666]">
-              As of now, we have not received any vulnerability reports that qualify for public
-              acknowledgment. This page will be updated to credit researchers as reports are
-              submitted and validated according to our policy.
-            </p>
-          </div>
-          <p className="mb-[10px] text-[14px] font-[500] leading-[25px] text-[#666]">
-            If you believe you have found a security vulnerability, please refer to our{' '}
-            <Link
-              href="/vulnerability-disclosure-policy"
-              className="text-[#005BB7] font-[700] underline decoration-dotted hover:decoration-solid transition-all"
-            >
-              Vulnerability Disclosure Policy
-            </Link>{' '}
-            for instructions on how to report it.
-          </p>
-        </div>
-      </div>
-    </div>
+    <main>
+      <h1>Security Acknowledgements</h1>
+      <p>We thank the people who responsibly report security problems with this site.</p>
+      <p>
+        No reports have been received yet. This page will list researchers, with their permission,
+        once a report is confirmed.
+      </p>
+      <p>
+        To report a problem, see the
+        <a href="../vulnerability-disclosure-policy/">Vulnerability Disclosure Policy</a>.
+      </p>
+    </main>
   )
 }
-
-export default index

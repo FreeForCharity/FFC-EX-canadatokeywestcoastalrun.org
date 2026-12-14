@@ -1,86 +1,53 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Donation Policy | Free For Charity',
-  description: 'Donation Policy for Free For Charity website',
+  title: 'Donation Policy | Canada to Key West Coastal Run',
+  description: 'How donations work on the Canada to Key West Coastal Run website.',
 }
 
+// Site-specific text (2026-12-14). Rendered inside <main> so
+// scripts/ffc-wrap-policy-pages.mjs puts it in the site's own header,
+// footer, colours and fonts after `next build`.
 export default function DonationPolicy() {
   return (
-    <main className="ffc-container py-16">
-      <div className="max-w-4xl mx-auto">
-        <h1 className="font-[var(--font-faustina)] text-[48px] leading-[60px] mb-8">
-          Donation Policy
-        </h1>
-
-        <div className="prose max-w-none font-[var(--font-lato)] text-[18px] leading-[28px]">
-          <p>
-            <strong>Effective Date:</strong> January 1, 2024
-          </p>
-
-          <h2 className="font-[var(--font-faustina)] text-[32px] leading-[40px] mt-8 mb-4">
-            Tax Deductibility
-          </h2>
-          <p>
-            Free For Charity is a qualified 501(c)(3) nonprofit organization (EIN: 46-2471893).
-            Donations are tax-deductible to the full extent allowed by law.
-          </p>
-
-          <h2 className="font-[var(--font-faustina)] text-[32px] leading-[40px] mt-8 mb-4">
-            Use of Donations
-          </h2>
-          <p>
-            Donations support our mission to reduce costs and increase revenues for nonprofits by
-            providing:
-          </p>
-          <ul>
-            <li>Free domain registration and hosting services</li>
-            <li>Technology consultation and support</li>
-            <li>Volunteer coordination and training</li>
-            <li>Administrative costs necessary to operate our programs</li>
-          </ul>
-
-          <h2 className="font-[var(--font-faustina)] text-[32px] leading-[40px] mt-8 mb-4">
-            Donation Processing
-          </h2>
-          <p>
-            Donations are processed securely through our payment partners. You will receive a
-            receipt for tax purposes via email after your donation is processed.
-          </p>
-
-          <h2 className="font-[var(--font-faustina)] text-[32px] leading-[40px] mt-8 mb-4">
-            Refund Policy
-          </h2>
-          <p>
-            We generally do not provide refunds for donations. However, if you believe an error has
-            occurred, please contact us within 30 days of your donation.
-          </p>
-
-          <h2 className="font-[var(--font-faustina)] text-[32px] leading-[40px] mt-8 mb-4">
-            Privacy
-          </h2>
-          <p>
-            Donor information is kept confidential and will not be shared with third parties except
-            as required by law.
-          </p>
-
-          <h2 className="font-[var(--font-faustina)] text-[32px] leading-[40px] mt-8 mb-4">
-            Contact Us
-          </h2>
-          <p>For questions about donations or this policy, please contact us at:</p>
-          <p>
-            Email:{' '}
-            <a
-              href="mailto:clarkemoyer@freeforcharity.org"
-              className="text-primary hover:underline"
-            >
-              clarkemoyer@freeforcharity.org
-            </a>
-            <br />
-            Phone: (520) 222-8104
-          </p>
-        </div>
-      </div>
+    <main>
+      <h1>Donation Policy</h1>
+      <p>
+        <em>Last updated: December 14, 2026</em>
+      </p>
+      <h2>Where donations go</h2>
+      <p>
+        This website does not accept or hold donations. Every Donate button sends you to the
+        <a
+          href="https://secure.nationalmssociety.org/site/Donation2?df_id=63293&amp;63293.donation=form1&amp;mfc_pref=T"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          National Multiple Sclerosis Society&apos;s donation form
+        </a>
+        , and your gift goes directly to the Society.
+      </p>
+      <h2>Tax deductibility</h2>
+      <p>
+        Stephen Moyer and this website are not a 501(c)(3) charity. Gifts made to the National
+        Multiple Sclerosis Society, a 501(c)(3) nonprofit, may be tax-deductible as allowed by law;
+        the Society sends the receipt.
+      </p>
+      <h2>Past fundraising</h2>
+      <p>
+        During the 2015 run, visitors could also give through PayPal to help with Stephen&apos;s
+        direct costs. That option closed when the run ended, and no money is collected for Stephen
+        through this site today.
+      </p>
+      <h2>Refunds and questions</h2>
+      <p>
+        For a receipt, refund or other question about a gift, contact the National Multiple
+        Sclerosis Society. For questions about this site, email
+        <a href="mailto:contact@canadatokeywestcoastalrun.org">
+          contact@canadatokeywestcoastalrun.org
+        </a>
+        .
+      </p>
     </main>
   )
 }
