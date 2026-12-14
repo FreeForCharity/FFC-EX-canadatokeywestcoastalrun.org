@@ -17,7 +17,7 @@ export default function DonationPolicy() {
       </p>
       <h2>Where donations go</h2>
       <p>
-        This website does not accept or hold donations. Every Donate button sends you to the
+        This website does not accept or hold donations. Every Donate button sends you to the{' '}
         <a
           href="https://secure.nationalmssociety.org/site/Donation2?df_id=63293&amp;63293.donation=form1&amp;mfc_pref=T"
           target="_blank"
@@ -42,7 +42,7 @@ export default function DonationPolicy() {
       <h2>Refunds and questions</h2>
       <p>
         For a receipt, refund or other question about a gift, contact the National Multiple
-        Sclerosis Society. For questions about this site, email
+        Sclerosis Society. For questions about this site, email{' '}
         <a href="mailto:contact@canadatokeywestcoastalrun.org">
           contact@canadatokeywestcoastalrun.org
         </a>
