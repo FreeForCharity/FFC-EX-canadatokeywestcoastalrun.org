@@ -1,0 +1,6 @@
+Contact: mailto:contact@canadatokeywestcoastalrun.org
+Contact: mailto:clarkemoyer@freeforcharity.org
+Expires: 2027-12-14T00:00:00.000Z
+Preferred-Languages: en
+Policy: https://canadatokeywestcoastalrun.org/vulnerability-disclosure-policy/
+Acknowledgments: https://canadatokeywestcoastalrun.org/security-acknowledgements/
