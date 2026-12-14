@@ -19,22 +19,14 @@ import {
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || ''
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://ffcworkingsite1.org'),
+  metadataBase: new URL('https://canadatokeywestcoastalrun.org'),
   title: {
-    default: 'Free For Charity | Reduce Costs, Increase Impact',
-    template: '%s | Free For Charity',
+    default: 'Canada to Key West Coastal Run',
+    template: '%s',
   },
   description:
-    'Free For Charity connects students, professionals, and businesses with nonprofits to reduce costs and increase revenues—putting more resources back into their missions.',
-  keywords: [
-    'nonprofit',
-    'charity',
-    'volunteer',
-    'donate',
-    'free hosting',
-    'domains',
-    'Microsoft 365',
-  ],
+    "Stephen Moyer's 2015 run of over 2,300 miles from St. Stephen, New Brunswick, to Key West, Florida, to raise awareness for multiple sclerosis.",
+  keywords: ['multiple sclerosis', 'MS awareness', 'run', 'Canada to Key West', 'Stephen Moyer'],
   robots: {
     index: true,
     follow: true,
@@ -51,26 +43,25 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    url: 'https://ffcworkingsite1.org/',
-    siteName: 'Free For Charity',
-    title: 'Free For Charity | Reduce Costs, Increase Impact',
+    url: 'https://canadatokeywestcoastalrun.org/',
+    siteName: 'Canada to Key West Coastal Run',
+    title: 'Canada to Key West Coastal Run',
     description:
-      'Connecting students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
+      "Stephen Moyer's 2015 run of over 2,300 miles from St. Stephen, New Brunswick, to Key West, Florida, to raise awareness for multiple sclerosis.",
     images: [
       {
         url: '/web-app-manifest-512x512.png',
         width: 512,
         height: 512,
-        alt: 'Free For Charity',
+        alt: 'Canada to Key West Coastal Run',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@freeforcharity',
-    title: 'Free For Charity | Reduce Costs, Increase Impact',
+    title: 'Canada to Key West Coastal Run',
     description:
-      'Connecting students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
+      "Stephen Moyer's 2015 run of over 2,300 miles from St. Stephen, New Brunswick, to Key West, Florida, to raise awareness for multiple sclerosis.",
     images: ['/web-app-manifest-512x512.png'],
   },
   icons: {
