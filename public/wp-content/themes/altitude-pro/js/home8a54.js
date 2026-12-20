@@ -1,9 +1,8 @@
 jQuery(function( $ ){
 
-	// Local Scroll Speed
-	$.localScroll({
-		duration: 750
-	});
+	// Smooth menu jumps. The bundled localScroll/scrollTo plugins scroll <body>,
+	// which current Chrome ignores, so use the browser's own anchor scrolling.
+	document.documentElement.style.scrollBehavior = 'smooth';
 
 	// Image Section Height
 	var windowHeight = $( window ).height();
