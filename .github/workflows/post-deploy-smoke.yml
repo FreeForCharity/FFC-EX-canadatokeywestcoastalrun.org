@@ -370,6 +370,15 @@ jobs:
               { name: 'donorbox', hosts: ['donorbox.org'] },
               { name: 'venmo', hosts: ['venmo.com'] },
             ];
+            // Sites whose Donate buttons go to another charity's own giving page
+            // (e.g. a fundraiser run for the National MS Society) list those
+            // hosts, one per line, in .github/donation-hosts.txt. They count as
+            // a real donation capability and do not open a Zeffy-migration issue.
+            try {
+              const extra = require('fs').readFileSync(process.env.GITHUB_WORKSPACE + '/.github/donation-hosts.txt', 'utf8')
+                .split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith('#'));
+              if (extra.length) PROVIDERS.push({ name: 'designated', hosts: extra });
+            } catch { /* no designated donation hosts for this site */ }
             const donationSurfaces = await page.evaluate((providers) => {
               const out = [];
               const provOf = (u) => {
@@ -421,7 +430,7 @@ jobs:
               } catch (e) { console.log('site-wide donation sweep skipped:', e.message); }
             }
             const zeffySurfaces = donationSurfaces.filter(s => s.provider === 'zeffy');
-            const otherProviders = [...new Set(donationSurfaces.filter(s => s.provider !== 'zeffy').map(s => s.provider))];
+            const otherProviders = [...new Set(donationSurfaces.filter(s => s.provider !== 'zeffy' && s.provider !== 'designated').map(s => s.provider))];
             const donationEmbeds = zeffySurfaces.filter(s => s.kind === 'embed').map(s => s.url);
 
             // Known-bad markers that a 200 HTTP check would miss.
